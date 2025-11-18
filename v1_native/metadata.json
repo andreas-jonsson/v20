@@ -5,8 +5,8 @@
     "cpu": "V20",
     "cpu_detail": "NEC JAPAN V20 8902NX D70108C-8 1984",
     "generator": "arduino8088 v1.1",
-    "author": "Daniel Balsom",
-    "date": "2024/05/25",
+    "author": "Andreas Jonsson",
+    "date": "2025/11/18",
     "opcodes": {
         "00": {
             "status": "normal",
@@ -438,19 +438,19 @@
         },
         "60": {
             "status": "normal",
-            "arch": "86"
+            "arch": "186"
         },
         "61": {
             "status": "normal",
-            "arch": "86"
+            "arch": "186"
         },
         "62": {
             "status": "normal",
-            "arch": "86"
+            "arch": "186"
         },
         "63": {
             "status": "normal",
-            "arch": "86"
+            "arch": "286"
         },
         "64": {
             "status": "prefix",
@@ -1070,7 +1070,7 @@
                 "0": {
                     "percentage": 50,
                     "status": "normal",
-                    "arch": "86",
+                    "arch": "186",
                     "flags": "o.......",
                     "flags-mask": 63487
                 },
